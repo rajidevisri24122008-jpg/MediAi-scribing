@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+}
+
+/* Main Layout */
+
+.login-container{
+    min-height:100vh;
+    display:flex;
+}
+
+/* Left Side */
+
+.login-left{
+    flex:1;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:50px;
+    text-align:center;
+}
+
+.login-left h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.login-left p{
+    max-width:500px;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.login-left img{
+    width:100%;
+    max-width:500px;
+}
+
+/* Right Side */
+
+.login-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#ffffff;
+}
+
+.login-card{
+    width:100%;
+    max-width:450px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.login-card h2{
+    text-align:center;
+    margin-bottom:10px;
+    color:#111827;
+}
+
+.login-card > p{
+    text-align:center;
+    color:#6b7280;
+    margin-bottom:30px;
+}
+
+/* Form */
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:500;
+    color:#374151;
+}
+
+.input-group input{
+    width:100%;
+    padding:14px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+}
+
+.input-group input:focus{
+    border-color:#2563eb;
+}
+
+/* Button */
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    transform:translateY(-2px);
+}
+
+/* Demo Info */
+
+.demo-info{
+    margin-top:25px;
+    padding:15px;
+    background:#eff6ff;
+    border-radius:10px;
+}
+
+.demo-info h4{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.demo-info p{
+    margin:5px 0;
+    font-size:14px;
+}
+
+/* Links */
+
+.bottom-links{
+    text-align:center;
+    margin-top:25px;
+}
+
+.bottom-links a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:500;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .login-container{
+        flex-direction:column;
+    }
+
+    .login-left{
+        padding:30px;
+    }
+
+    .login-left h1{
+        font-size:36px;
+    }
+
+    .login-card{
+        margin:20px;
+    }
+}
